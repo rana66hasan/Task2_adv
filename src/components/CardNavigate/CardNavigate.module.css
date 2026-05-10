@@ -1,0 +1,169 @@
+.DivBaseCardNavigate {
+    width: 773px;
+    height: 588px;
+    opacity: 1;
+    gap: 80px;
+    border-radius: 12px;
+    padding: 80px;
+    background-color: #FFFFFF;
+    border: 2px solid #262626;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+    text-align: center;
+    font-family: var(--font_primary);
+}
+
+.DivSubCardNavigate {
+    height: 20px;
+    opacity: 1;
+    gap: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: fit-content;
+    margin: auto;
+}
+
+.DivBaseCardNavigate h3 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    line-height: 130%;
+    color: #1A1A1A;
+    margin-bottom: 30px;
+    font-family: var(--font_secondary);
+}
+
+.DivSub2CardNavigate {
+    width: 79.83px;
+    height: 12px;
+    opacity: 1;
+    gap: 10px;
+    padding: 6px 6px 6px 0px;
+    background-color: #FFBE99;
+}
+
+.DivSub2CardNavigate div {
+    width: 73.83px;
+    height: 0px;
+    opacity: 1;
+    border: 2px solid #000000;
+}
+
+.DivBaseCardNavigate p {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    color: #4C4C4D;
+    margin-top: 50px;
+}
+
+.DivBaseCardNavigate button {
+    width: 613px;
+    height: 66px;
+    opacity: 1;
+    gap: 10px;
+    border-radius: 10px;
+    padding: 18px 0px 18px 0px;
+    background-color: #FFDECC;
+    border: 2px solid #262626;
+    box-shadow: 4px 4px 0px 2px #1E1E1E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: #333333;
+    font-weight: 500;
+    margin-top: 80px;
+    font-family: var(--font_primary);
+}
+
+.DivSubCardNavigate::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: -10px;
+    top: -1px;
+    transform: translate(-50%);
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid #262626;
+    background-color: #FFFFFF;
+}
+
+.DivSubCardNavigate::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: -28px;
+    top: -1px;
+    transform: translate(-50%);
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid #262626;
+    background-color: #FFFFFF;
+}
+
+@media(max-width:1746px) {
+    .DivBaseCardNavigate {
+        width: 620px;
+        height: fit-content;
+        gap: 60px;
+        padding: 60px;
+
+    }
+
+    .DivBaseCardNavigate button {
+        width: 500px;
+        height: 63px;
+        padding-top: 18px;
+        padding-bottom: 18px;
+        font-size: 20px;
+    }
+
+    .DivBaseCardNavigate p {
+        margin-bottom: 60px;
+        font-size: 16px;
+    }
+
+    .DivBaseCardNavigate h3 {
+        font-size: 34px;
+    }
+}
+
+@media(max-width:800px) {
+    .DivBaseCardNavigate {
+        width: 358px;
+        height: fit-content;
+        gap: 40px;
+        padding: 40px;
+    }
+
+    .DivBaseCardNavigate button {
+        width: 278px;
+        height: 56px;
+        padding-top: 16px;
+        padding-bottom: 16px;
+        font-size: 16px;
+    }
+
+    .DivBaseCardNavigate p {
+        margin-bottom: 40px;
+    }
+
+    .DivBaseCardNavigate h3 {
+        font-size: 28px;
+    }
+
+    .DivSub2CardNavigate {
+        width: 38px;
+        height: 12px;
+
+    }
+
+    .DivSub2CardNavigate div {
+        width: 32px;
+    }
+}

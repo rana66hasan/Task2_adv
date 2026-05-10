@@ -1,0 +1,27 @@
+.Div2SectionAdmission {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    row-gap: 100px;
+    column-gap: 50px;
+    padding: 100px 162px 200px 162px;
+}
+
+@media(max-width:1918px) {
+    .Div2SectionAdmission {
+        padding: 80px 80px 150px 80px;
+        row-gap: 80px;
+        column-gap: 40px;
+    }
+}
+@media(max-width:1440px) {
+    .Div2SectionAdmission {
+        padding: 50px 16px 80px 16px;
+    }
+}
+@media(max-width:787px) {
+    .Div2SectionAdmission {
+        row-gap: 0px;
+    }
+}

@@ -1,0 +1,106 @@
+.DivSection2 {
+    margin: 100px 162px 200px 162px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.DivSection2Div {
+    width: 768px;
+    height: 410px;
+    opacity: 1;
+    border-radius: 10px;
+    padding: 50px;
+    border: 2px solid #262626;
+    background-color: #FFFFFF;
+    box-shadow: 4px 4px 0px 2px #1E1E1E;
+    gap: 60px;
+    display: flex;
+    flex-direction: column;
+}
+
+.DivSection2Div div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.DivSection2Div h3 {
+    font-family: var(--font_secondary);
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    line-height: 130%;
+    color: #1A1A1A;
+}
+
+.DivSection2Div p {
+    font-family: var(--font_primary);
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    line-height: 150%;
+}
+
+@media(max-width:1600px) {
+    .DivSection2 {
+        margin: 80px 80px 154px 80px;
+        gap: 40px;
+    }
+
+    .DivSection2Div {
+        width: 620px;
+        height: 330px;
+        gap: 50px;
+    }
+
+    .DivSection2Div img {
+        width: 60px;
+        height: 60px;
+
+    }
+
+    .DivSection2Div h3 {
+        font-size: 38px;
+    }
+
+    .DivSection2Div p {
+        font-size: 16px;
+    }
+}
+
+@media(max-width:1335px) {
+    .DivSection2 {
+        margin: 50px 16px 80px 16px;
+        gap: 30px;
+    }
+
+    .DivSection2Div {
+        width: 620px;
+        gap: 40px;
+    }
+
+    .DivSection2Div img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .DivSection2Div h3 {
+        font-size: 30px;
+    }
+}
+
+@media(max-width:1000px) {
+    .DivSection2 {
+        flex-direction: column;
+    }
+}
+
+@media(max-width:700px) {
+    .DivSection2Div {
+        width: 358px;
+        height: 386px;
+        padding: 40px;
+    }
+}

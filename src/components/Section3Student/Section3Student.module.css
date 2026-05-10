@@ -1,0 +1,22 @@
+.Div2Section3Student {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 100px 162px 200px 162px;
+    gap: 50px;
+}
+
+@media(max-width:1917px) {
+    .Div2Section3Student {
+        padding: 80px 80px 150px 80px;
+        gap: 40px;
+    }
+}
+
+@media(max-width:1917px) {
+    .Div2Section3Student {
+        padding: 50px 16px 80px 16px;
+        gap: 40px;
+    }
+}

@@ -1,0 +1,140 @@
+.DivCardAcademics,
+.DivCardAcademics2 {
+    width: 498px;
+    height: 570px;
+    opacity: 1;
+    gap: 20px;
+    border-radius: 12px;
+    padding: 0px 50px 50px 50px;
+    background-color: #FFFFFF;
+    border: 2px solid #262626;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.DivCardAcademics h4,
+.DivCardAcademics2 h4 {
+    font-family: var(--font_secondary);
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 130%;
+    text-align: center;
+    color: #1A1A1A;
+}
+
+.DivCardAcademics p,
+.DivCardAcademics2 p {
+    font-family: var(--font_primary);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    text-align: center;
+    color: #4C4C4D;
+}
+
+.Dic2AcademicsCard img {
+    position: absolute;
+    top: 50px;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+
+
+.DivCardAcademics .Dic2AcademicsCard div {
+    width: 125px;
+    height: 384px;
+    opacity: 1;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+    background-color: #FFEFE5;
+    border: 2px solid #262626;
+}
+
+.DivCardAcademics2 .Dic2AcademicsCard div {
+    width: 499px;
+    height: 93px;
+    opacity: 1;
+    background-color: #FFEFE5;
+    border: 2px solid #262626;
+    margin: 155px 0px 135px 0px;
+
+}
+
+@media(max-width:1735px) {
+
+    .DivCardAcademics,
+    .DivCardAcademics2 {
+        width: 400px;
+        height: 433px;
+        gap: 14px;
+        border-radius: 10px;
+        padding: 0px 40px 40px 40px;
+    }
+
+    .DivCardAcademics h4,
+    .DivCardAcademics2 h4 {
+        font-size: 24px;
+    }
+
+    .DivCardAcademics p,
+    .DivCardAcademics2 p {
+        font-size: 16px;
+    }
+
+    .Dic2AcademicsCard img {
+        top: 40px;
+        width: 320px;
+        height: 220px;
+    }
+
+    .DivCardAcademics .Dic2AcademicsCard div {
+        width: 103px;
+        height: 282px;
+        opacity: 1;
+        border-bottom-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+    }
+
+    .DivCardAcademics2 .Dic2AcademicsCard div {
+        width: 400px;
+        margin: 107px 0px 90px 0px;
+
+    }
+}
+
+@media(max-width:1315px) {
+
+    .DivCardAcademics,
+    .DivCardAcademics2 {
+        width: 358px;
+        height: 406px;
+        gap: 10px;
+        padding: 0px 30px 30px 30px;
+    }
+
+    .DivCardAcademics h4,
+    .DivCardAcademics2 h4 {
+        font-size: 22px;
+    }
+
+    .Dic2AcademicsCard img {
+        top: 30px;
+        width: 298px;
+        height: 191px;
+    }
+
+    .DivCardAcademics .Dic2AcademicsCard div {
+        width: 93px;
+        height: 237px;
+    }
+
+    .DivCardAcademics2 .Dic2AcademicsCard div {
+        width: 358px;
+        margin: 97px 0px 60px 0px;
+
+    }
+}

@@ -1,0 +1,284 @@
+.DivBotomSection4 {
+    margin: 100px 162px 0px 162px;
+    padding: 150px;
+    border-radius: 12px;
+    background: #FFFFFF;
+    border: 2px solid #262626;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    margin-bottom: 200px;
+}
+
+.DivSubFourAbout {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    position: relative;
+}
+
+.partLeftAbout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 364px;
+    height: 148px;
+    opacity: 1;
+    padding: 30px 50px;
+    gap: 20px;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    border: 2px solid #262626;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+    position: relative;
+}
+
+.partLeftAbout p {
+    font-family: var(--font_secondary);
+    font-weight: 700;
+    font-size: 68px;
+    line-height: 130%;
+    color: #1A1A1A;
+}
+
+.psrtRightAbout h4 {
+    font-family: var(--font_secondary);
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 130%;
+    color: #1A1A1A;
+}
+
+.psrtRightAbout p {
+    font-family: var(--font_primary);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    color: #333333;
+}
+
+.circleAbout {
+    width: 20px;
+    height: 20px;
+    opacity: 1;
+    background: #FFFFFF;
+    border: 2px solid #262626;
+    border-radius: 50%;
+}
+
+.lineSmallAbout {
+    width: 55px;
+    height: 12px;
+    gap: 10px;
+    opacity: 1;
+    padding-top: 6px;
+    padding-right: 6px;
+    padding-bottom: 6px;
+    background-color: #FFBE99;
+
+}
+
+.lineSmallAbout div {
+    width: 49px;
+    height: 0px;
+    opacity: 1;
+    border: 2px solid #000000
+}
+
+.fourDivAbout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: -90px;
+}
+
+.lineBigAbout {
+    height: 235px;
+    width: 12px;
+    padding: 0px 6px;
+    background-color: #FFBE99;
+    position: absolute;
+    top: 20px;
+    left: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lineBigAbout div {
+    width: 0px;
+    height: 235px;
+    border: 2px solid #000000
+}
+
+@media(max-width:1700px) {
+    .DivBotomSection4 {
+        margin: 80px 80px 0px 80px;
+        padding: 100px 100px 100px 150px;
+        gap: 80px;
+        margin-bottom: 150px;
+    }
+
+    .DivSubFourAbout {
+        gap: 40px;
+    }
+
+    .partLeftAbout {
+        width: 259px;
+        height: 110px;
+        padding: 24px 34px;
+    }
+
+    .partLeftAbout p {
+        font-size: 48px;
+    }
+
+    .psrtRightAbout h4 {
+        font-size: 24px;
+    }
+
+    .psrtRightAbout p {
+        font-size: 16px;
+    }
+
+    .partLeftAbout img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .lineBigAbout {
+        height: 190px;
+        top: 20px;
+    }
+
+    .lineBigAbout div {
+        height: 190px;
+    }
+}
+
+@media(max-width:1200px) {
+    .DivBotomSection4 {
+        margin: 50px 16px 0px 16px;
+        padding: 50px 20px 50px 150px;
+        gap: 50px;
+        margin-bottom: 80px;
+    }
+
+    .DivSubFourAbout {
+        gap: 30px;
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .partLeftAbout {
+        width: 206px;
+        height: 90px;
+        padding: 20px 24px;
+    }
+
+    .partLeftAbout p {
+        font-size: 38px;
+    }
+
+    .psrtRightAbout h4 {
+        font-size: 22px;
+    }
+
+    .partLeftAbout img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .lineBigAbout {
+        height: 250px;
+    }
+
+    .lineBigAbout div {
+        height: 250px;
+    }
+
+    .lineSmallAbout {
+        width: 22px;
+    }
+
+    .lineSmallAbout div {
+        width: 16px;
+    }
+    .fourDivAbout {
+        left: -60px;
+    }
+
+}
+@media(max-width:960px){
+    .DivBotomSection4{
+        padding-left: 100px;
+    }
+}
+@media(max-width:780px){
+    .lineBigAbout {
+        height: 290px;
+    }
+
+    .lineBigAbout div {
+        height: 290px;
+    }
+}
+@media(max-width:630px){
+    .lineBigAbout {
+        height: 300px;
+    }
+
+    .lineBigAbout div {
+        height: 300px;
+    }
+}
+@media(max-width:545px){
+    .lineBigAbout {
+        height: 320px;
+    }
+
+    .lineBigAbout div {
+        height: 320px;
+    }
+}
+@media(max-width:500px){
+    .DivBotomSection4{
+        padding-left: 70px;
+    }
+}
+@media(max-width:454px){
+    .lineBigAbout {
+        height: 350px;
+    }
+
+    .lineBigAbout div {
+        height: 350px;
+    }
+}
+@media(max-width:450px){
+    .psrtRightAbout{
+        margin-left: -20px;
+}
+}
+@media(max-width:400px){
+    .lineBigAbout {
+        height: 370px;
+    }
+
+    .lineBigAbout div {
+        height: 360px;
+    }
+}
+@media(max-width:395px){
+    .lineBigAbout {
+        height: 400px;
+    }
+
+    .lineBigAbout div {
+        height: 400px;
+    }
+}
+
+

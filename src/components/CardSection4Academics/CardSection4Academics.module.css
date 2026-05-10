@@ -1,0 +1,146 @@
+.DivCardSection4Academics {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Div1CardHard {
+    position: absolute;
+    top: 0px;
+    transform: translateY(-50%);
+    display: flex;
+    gap: 40px;
+}
+
+.Div2CardHard {
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    width: 1569px;
+    height: 414px;
+    gap: 40px;
+    opacity: 1;
+    padding: 200px 50px 50px 50px;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    border: 2px solid #262626;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+}
+
+.Div2CardHard3 button {
+    border: 0px;
+    padding: 0px;
+}
+
+.Div2CardHard2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Div2CardHard3 {
+    display: flex;
+    gap: 20px;
+}
+
+.Div2CardHard3 img {
+    width: 58px;
+    height: 58px;
+    opacity: 1;
+    border-radius: 8px;
+    padding: 14px;
+    background-color: #FFFFFF;
+    border: 2px solid #333333;
+}
+
+.Div2CardHard2 h3 {
+    font-family: var(--font_secondary);
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 130%;
+    color: #1A1A1A;
+}
+
+.Div2CardHard p {
+    font-family: var(--font_primary);
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 150%;
+    color: #4C4C4D;
+}
+
+@media(max-width:1650px) {
+    .Div2CardHard {
+        width: 1280px;
+        height: 358px;
+        gap: 30px;
+        padding: 180px 40px 40px 40px;
+    }
+
+    .Div2CardHard3 {
+        gap: 16px;
+    }
+
+    .Div2CardHard3 img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .Div2CardHard2 h3 {
+        font-size: 34px;
+    }
+
+    .Div2CardHard p {
+        font-size: 20px;
+    }
+
+    .Div1CardHard img {
+        width: 270px;
+        height: 270px;
+    }
+}
+
+@media(max-width:1340px) {
+    .Div2CardHard {
+        width: fit-content;
+        height: 318px;
+    }
+
+    .Div2CardHard2 h3 {
+        font-size: 28px;
+    }
+
+    .Div2CardHard p {
+        font-size: 18px;
+    }
+
+    .Div1CardHard img {
+        width: 200px;
+        height: 200px;
+    }
+}
+
+@media(max-width:900px) {
+    .Div2CardHard {
+        height: 382px;
+        width: 358px;
+        gap: 20px;
+        padding: 120px 30px 30px 30px;
+    }
+
+    .Div1CardHard img {
+        width: 298px;
+        height: 203px;
+    }
+
+    .Div2CardHard2 {
+        flex-direction: column-reverse;
+        gap: 20px;
+    }
+
+    .Div1CardHard {
+
+        transform: translateY(-60%);
+    }
+}

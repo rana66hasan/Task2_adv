@@ -1,0 +1,21 @@
+.DivCardsStudentSection4 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 100px 162px 0px 162px;
+    gap: 40px;
+}
+
+@media(max-width:1917px) {
+    .DivCardsStudentSection4 {
+        padding: 80px 80px 0px 80px;
+        gap: 30px;
+    }
+}
+
+@media(max-width:1421px) {
+    .DivCardsStudentSection4 {
+        padding: 50px 16px 0px 16px;
+    }
+}

@@ -1,0 +1,82 @@
+.AllCardsDiv {
+    margin: 100px 162px 0px 162px;
+}
+
+.AllCardsDiv2,
+.AllCardsDiv {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+    gap: 295px;
+}
+
+.tabCardsAcademics {
+    height: 54px;
+    gap: 10px;
+    opacity: 1;
+    border-radius: 8px;
+    padding: 14px 20px;
+    background-color: #FFFFFF;
+    border: 2px solid #333333;
+    font-family: var(--font_primary);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 130%;
+    color: #1A1A1A;
+    flex: 0 0 auto;
+}
+
+
+.DivsTapsAcademics {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    white-space: nowrap;
+    width: 100%;
+}
+
+.DivBaseScroll {
+    overflow-y: hidden;
+    overflow-x: auto;
+    width: 100%;
+    scrollbar-width: none;
+}
+
+
+.activeTab {
+    background-color: #FFEFE5;
+}
+
+@media(max-width:1650px) {
+    .AllCardsDiv {
+        margin: 80px 80px 0px 80px;
+    }
+
+    .AllCardsDiv2,
+    .AllCardsDiv {
+        gap: 212px;
+    }
+
+    .tabCardsAcademics {
+        height: 41px;
+        padding: 10px 16px;
+        font-size: 16px;
+    }
+
+    .DivsTapsAcademics {
+        gap: 10px;
+    }
+}
+
+@media(max-width:1150px) {
+    .AllCardsDiv {
+        margin: 50px 16px 0px 16px;
+    }
+
+    .AllCardsDiv2,
+    .AllCardsDiv {
+        gap: 197px;
+    }
+}

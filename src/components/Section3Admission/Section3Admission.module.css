@@ -1,0 +1,146 @@
+.SchedularAdmissionBottom {
+    padding: 100px 162px 0px 162px;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+
+}
+
+.Table1 {
+    width: 100%;
+    height: 500px;
+    border-radius: 12px;
+    padding: 60px;
+    opacity: 1;
+    background: #FFFFFF;
+    border: 2px solid #262626;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+}
+
+.THeader1 {
+    background-color: #FFFFFF;
+}
+
+.THeader1 th {
+    width: 295px;
+    height: 80px;
+    gap: 10px;
+    opacity: 1;
+    padding: 20px 34px;
+    background: #FFEFE5;
+    border: 2px solid #262626;
+    text-align: start;
+    font-size: 20px;
+    font-family: var(--font_primary);
+    font-weight: 500;
+    color: #262626;
+}
+
+.THeader1 th:first-child {
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+.THeader1 th:last-child {
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+.Table1 tbody {
+    height: 270px;
+    opacity: 1;
+    background-color: #FFFCFA;
+    border: 2px solid #262626;
+    margin-top: 30px;
+}
+
+.Table1 tbody td {
+    font-size: 20px;
+    font-family: var(--font_primary);
+    font-weight: 500;
+    color: #262626;
+    line-height: 150%;
+    width: 295px;
+    height: 90px;
+    opacity: 1;
+    padding: 30px 34px;
+    border: 2px solid #262626
+}
+
+.Table1 tbody tr:first-child td:first-child {
+    border-top-left-radius: 12px;
+}
+
+.Table1 tbody tr:first-child td:last-child {
+    border-top-right-radius: 12px;
+}
+
+.Table1 tbody tr:last-child td:first-child {
+    border-bottom-left-radius: 12px;
+}
+
+.Table1 tbody tr:last-child td:last-child {
+    border-bottom-right-radius: 12px;
+}
+
+@media(max-width:1540px) {
+    .SchedularAdmissionBottom {
+        padding: 80px 80px 0px 80px;
+        gap: 60px;
+    }
+}
+
+@media(max-width:1450px) {
+    .Table1 {
+        height: 418px;
+        border-radius: 10px;
+        padding: 50px;
+    }
+
+    .THeader1 th {
+        width: 236px;
+        height: 63px;
+        padding: 18px 30px;
+        font-size: 18px;
+    }
+
+    .Table1 tbody td {
+        font-size: 18px;
+        width: 236px;
+        height: 75px;
+        padding: 24px 30px;
+    }
+}
+
+@media(max-width:1330px) {
+    .SchedularAdmissionBottom {
+        padding: 50px 16px 0px 16px;
+        gap: 40px;
+    }
+
+    .DivTable {
+        overflow-x: auto;
+    }
+
+    .Table1 {
+        min-width: 1330px;
+        padding: 30px 30px 50px 30px;
+    }
+
+    .DivTable::-webkit-scrollbar {
+        height: 8px;
+    }
+
+    .DivTable::-webkit-scrollbar-track {
+        border-radius: 10px;
+        background-color: #262626;
+    }
+
+    .DivTable::-webkit-scrollbar-thumb {
+        background-color: #FFAE80;
+        border-radius: 10px;
+    }
+}

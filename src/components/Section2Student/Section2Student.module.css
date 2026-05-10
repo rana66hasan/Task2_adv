@@ -1,0 +1,21 @@
+.DivCardsStudent {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 100px 162px 200px 162px;
+    row-gap: 85px;
+    column-gap: 40px;
+}
+
+@media(max-width:1917px) {
+    .DivCardsStudent {
+        padding: 80px 80px 150px 80px;
+        row-gap: 68px;
+    }
+}
+@media(max-width:800px) {
+    .DivCardsStudent {
+        padding: 50px 16px 80px 16px;
+    }
+}

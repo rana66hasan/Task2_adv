@@ -1,0 +1,175 @@
+.DivBaseNav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    opacity: 1;
+    border-radius: 12px;
+    border: 2px solid #262626;
+    margin-top: 14px;
+    background-color: #FFFFFF;
+    overflow: hidden;
+}
+
+.Div1Nav {
+    display: flex;
+    align-items: center;
+    border-top-left-radius: 12px;
+    border-end-start-radius: 12px;
+    background-color: #FF8D4D;
+    height: 80px;
+    opacity: 1;
+    gap: 10px;
+    padding: 20px 24px;
+}
+
+.DivBaseNav ul {
+    display: flex;
+    list-style: none;
+}
+
+.DivBaseNav ul a {
+    text-decoration: none;
+    color: #262626;
+}
+
+.DivBaseNav ul li {
+    font-size: 20px;
+    font-weight: 500;
+    padding: 25px 34px;
+    height: 80px;
+    opacity: 1;
+    background: #FFFFFF;
+    border: 2px solid #262626;
+    font-family: var(--font_primary);
+}
+
+.DivBaseNavHidden ul li {
+    padding: 10px 30px;
+    height: fit-content;
+}
+
+
+.DivBaseNav ul .endButtonNav {
+    border-end-end-radius: 12px;
+    border-top-right-radius: 12px;
+    background-color: #FFAE80;
+
+}
+
+
+.DivBaseNavHidden {
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+    height: 62px;
+    opacity: 1;
+    border-radius: 12px;
+    border: 2px solid #262626;
+    margin-top: 14px;
+    background-color: #FFFFFF;
+    position: relative;
+}
+
+.DivBaseNavHidden button {
+    width: 88px;
+    height: 62px;
+    gap: 10px;
+    background-color: #FFEFE5;
+    border-width: 0px, 2px, 0px, 2px;
+    border-style: solid;
+    border-color: #262626;
+    border-end-end-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.DivBaseNavHidden ul li a {
+    text-decoration: none;
+    color: #262626;
+}
+
+
+.sideBar {
+    position: absolute;
+    width: 250px;
+    height: fit-content;
+    background-color: #FF8D4D;
+    right: -450px;
+    top: 0px;
+    box-shadow: 0px 0px 5px 1px gray;
+    border-radius: 12px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    z-index: 100;
+}
+
+.sideBar2 {
+    position: absolute;
+    width: 250px;
+    height: fit-content;
+    background-color: #FF8D4D;
+    right: 0px;
+    top: 2px;
+    box-shadow: 0px 0px 5px 1px gray;
+    border-radius: 12px;
+    transition: 0.4s;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    z-index: 100;
+}
+
+.ULSideBar {
+    display: flex;
+    list-style: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.ULSideBar li {
+    font-size: 20px;
+    font-weight: 500;
+    padding: 25px 34px;
+    height: 80px;
+    opacity: 1;
+    background: #FFFFFF;
+    border: 2px solid #262626;
+    font-family: var(--font_primary);
+    border-radius: 24px;
+    width: fit-content;
+}
+
+.activee a {
+    background-color: #e9f723;
+}
+
+@media(max-width:1420px) {
+    .DivBaseNav ul li {
+        font-size: 16px;
+        padding: 16px 30px;
+        height: 66px;
+    }
+
+    .DivBaseNav {
+        height: 66px;
+    }
+
+    .Div1Nav {
+        height: 66px;
+    }
+}
+
+@media(max-width:1150px) {
+    .DivBaseNav {
+        display: none;
+    }
+
+    .DivBaseNavHidden {
+        display: flex;
+    }
+
+    .Div1Nav {
+        height: 62px;
+    }
+}

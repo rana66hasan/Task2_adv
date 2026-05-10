@@ -1,0 +1,161 @@
+.DivBaseCard5About {
+    width: 773px;
+    height: 502px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    opacity: 1;
+    border-radius: 12px;
+    padding: 50px;
+    background-color: #FFFFFF;
+    border: 2px solid #262626;
+    box-shadow: 4px 4px 0px 1px #1E1E1E;
+}
+
+.Div1BaseAbout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.Div11BaseAbout {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.Div11BaseAbout p {
+    font-family: var(--font_secondary);
+    font-weight: 800;
+    font-size: 30px;
+    line-height: 150%;
+}
+
+.Div2BaseAbout {
+    width: 673px;
+    height: 272px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    opacity: 1;
+    border-radius: 12px;
+    padding: 30px;
+    background-color: #FFF5F0;
+    border: 2px solid #262626
+}
+
+.Div2BaseAbout h4 {
+    font-family: var(--font_primary);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 150%;
+    color: #333333;
+
+}
+
+.Div2BaseAbout p {
+    font-family: var(--font_primary);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    color: #333333;
+
+}
+
+@media(max-width:1756px) {
+    .DivBaseCard5About {
+        width: 620px;
+        height: 404px;
+        gap: 24px;
+        padding: 40px;
+    }
+
+    .Div1BaseAbout {
+        gap: 16px;
+    }
+
+    .Div11BaseAbout {
+        gap: 12px;
+    }
+
+    .Div11BaseAbout p {
+        font-size: 24px;
+    }
+
+    .Div2BaseAbout {
+        width: 540px;
+        height: 220px;
+        gap: 16px;
+        padding: 24px;
+    }
+
+    .Div2BaseAbout h4 {
+        font-size: 20px;
+    }
+
+    .Div2BaseAbout p {
+        font-size: 16px;
+    }
+}
+
+@media(max-width:1756px) {
+    .DivBaseCard5About {
+        padding: 30px;
+    }
+
+    .Div1BaseAbout {
+        gap: 10px;
+    }
+
+    .Div11BaseAbout {
+        gap: 10px;
+    }
+
+    .Div11BaseAbout p {
+        font-size: 20px;
+    }
+
+    .Div2BaseAbout {
+        gap: 12px;
+        padding: 20px;
+    }
+}
+@media(max-width:1315px) {
+    .DivBaseCard5About {
+        width: 520px;
+    }
+
+    .Div2BaseAbout {
+        width: 440px;
+    }
+}
+@media(max-width:1115px) {
+    .DivBaseCard5About {
+        width: 480px;
+    }
+
+    .Div2BaseAbout {
+        width: 400px;
+    }
+}
+@media(max-width:1035px) {
+    .DivBaseCard5About {
+        width: 358px;
+        height: 454px;
+    }
+
+    .Div2BaseAbout {
+        width: 298px;
+        
+        height: 310px;
+    }
+    .Div1BaseAbout img{
+        width: 48px;
+        height: 48px;
+    }
+    .Div11BaseAbout img{
+        width: 60px;
+        height: 60px;
+    }
+}

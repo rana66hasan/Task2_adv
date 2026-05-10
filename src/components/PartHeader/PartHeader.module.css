@@ -1,0 +1,200 @@
+.DivTopHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+    border-radius: 12px;
+    padding: 150px 120px;
+    gap: 40px;
+    opacity: 1;
+    background-color: #FFFFFF;
+    border: 2px solid #262626;
+    box-shadow: 8px 8px 0px 1px #1E1E1E;
+    margin-top: 60px;
+}
+
+.DivTopHeader .ImgBase {
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+
+.DivTopHeader .Div2topHeaderDisplay,
+.DivTopHeader .Div1topHeaderDisplay {
+    width: 50%;
+}
+
+.DivTopHeader h2 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    line-height: 130%;
+    font-family: var(--font_secondary);
+    color: #1A1A1A;
+}
+
+.DivTopHeader button {
+    border-radius: 8px;
+    padding: 10px 20px;
+    opacity: 1;
+    background-color: #FFFFFF;
+    border: 2px solid #262626;
+    margin-bottom: 14px;
+    font-family: var(--font_primary);
+    color: #333333;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.DivTopHeader .DivP {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    font-family: var(--font_primary);
+    color: #333333;
+}
+
+.displayNone {
+    display: none;
+}
+
+.Div2topHeaderDisplay {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.displayBlock {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+
+.displayBlock div {
+    width: 370px;
+    height: 80px;
+    border-radius: 12px;
+    gap: 10px;
+    opacity: 1;
+    padding: 20px;
+    background-color: #FFFCFA;
+    border: 2px solid #262626;
+    display: flex;
+    align-items: center;
+}
+
+.displayBlock p {
+    font-family: var(--font_primary);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    color: #262626;
+}
+
+@media(max-width:1915px) {
+    .displayBlock p {
+        font-size: 16px;
+    }
+
+    .displayBlock img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .displayBlock div {
+        width: 257px;
+        gap: 8px;
+        height: 64px;
+        padding: 16px;
+    }
+
+    .displayBlock {
+        gap: 20px;
+    }
+}
+
+@media(max-width:1620px) {
+    .DivTopHeader {
+        margin: 40px 30px 0px 30px;
+        padding: 100px 80px;
+    }
+
+    .DivTopHeader .ImgBase {
+        width: 137px;
+        height: 137px;
+    }
+
+    .DivTopHeader h2 {
+        font-size: 38px;
+    }
+
+    .DivTopHeader .DivP {
+        font-size: 16px;
+    }
+
+    .DivTopHeader button {
+        padding: 8px 16px;
+        margin-bottom: 10px;
+        font-size: 16px;
+    }
+
+    .displayBlock {
+        gap: 10px;
+    }
+}
+
+@media(max-width:1350px) {
+    .DivTopHeader {
+        margin: 40px 0px 0px 0px;
+        padding: 50px 30px;
+    }
+
+    .DivTopHeader h2 {
+        font-size: 28px;
+    }
+
+    .DivTopHeader .ImgBase {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+@media(max-width:1200px) {
+    .displayBlock {
+        gap: 5px;
+    }
+}
+
+@media(max-width:1175px) {
+    .DivTopHeader {
+        padding-left: 50px;
+    }
+
+    .DivTopHeader .Div2topHeaderDisplay {
+        width: 80%;
+    }
+}
+
+@media(max-width:920px) {
+    .DivTopHeader {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .DivTopHeader .Div1topHeaderDisplay,
+    .Div2topHeaderDisplay {
+        width: fit-content;
+    }
+
+    .DivTopHeader button {
+        font-size: 14px;
+    }
+
+    .DivTopHeader .Div2topHeaderDisplay {
+        width: 100%;
+    }
+}

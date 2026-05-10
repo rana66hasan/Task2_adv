@@ -1,0 +1,89 @@
+.DivBaseBenefitCard {
+    width: 504px;
+    height: 306px;
+    opacity: 1;
+    gap: 20px;
+    border-radius: 12px;
+    padding: 80px 50px 50px 50px;
+    background-color: #FFFFFF;
+    border: 2px solid #262626;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    position: relative;
+    font-family: var(--font_primary);
+    margin-bottom: 50px;
+}
+
+.DivBaseBenefitCard img {
+    position: absolute;
+    left: 80px;
+    top: 0;
+    transform: translate(-50%, -50%);
+}
+
+.DivBaseBenefitCard h4 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 28px;
+    line-height: 130%;
+    color: #1A1A1A;
+    font-family: var(--font_secondary);
+}
+
+.DivBaseBenefitCard p {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #4C4C4D;
+
+}
+
+@media(max-width:1752px) {
+    .DivBaseBenefitCard {
+        width: 299px;
+        height: 267px;
+        opacity: 1;
+        padding: 60px 40px 40px 40px;
+        width: 400px;
+    }
+
+    .DivBaseBenefitCard p {
+        font-size: 16px;
+    }
+
+    .DivBaseBenefitCard h4 {
+        font-size: 24px;
+    }
+
+}
+
+@media(max-width:872px) {
+    .DivBaseBenefitCard {
+        padding: 50px 40px 30px 30px;
+    }
+
+    .DivBaseBenefitCard img {
+        width: 56px;
+        height: 56px;
+    }
+
+    .DivBaseBenefitCard h4 {
+        font-size: 22px;
+    }
+}
+
+@media(max-width:450px) {
+    .DivBaseBenefitCard {
+        padding: 50px 40px 30px 30px;
+        width: fit-content;
+    }
+
+    .DivBaseBenefitCard img {
+        width: 56px;
+        height: 56px;
+    }
+}

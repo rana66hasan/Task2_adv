@@ -1,0 +1,64 @@
+.DivBaseCardTest {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 425px;
+    height: 462px;
+    opacity: 1;
+    gap: 30px;
+    border-radius: 12px;
+    padding: 50px;
+    background: #FFFFFF;
+    border: 2px solid #262626;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+    font-family: var(--font_primary);
+}
+
+.DivBaseCardTest .DivCardTestP1 {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 150%;
+    color: #333333;
+
+}
+
+.DivBaseCardTest .DivCardTestP2 {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    text-align: center;
+    color: #333333;
+
+}
+
+.DivBaseCardTest .DivSubCardTest {
+    width: 140px;
+    height: 24px;
+    opacity: 1;
+    gap: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+
+@media(max-width:1440px) {
+    .DivBaseCardTest {
+        padding: 30px;
+        height: fit-content;
+    }
+}
+
+@media(max-width:1329px) {
+    .DivBaseCardTest {
+        display: none;
+        padding: 30px;
+    }
+
+    .active {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 358px;
+    }
+
+}

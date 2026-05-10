@@ -1,0 +1,16 @@
+.DivHeaderAdmission{
+    padding: 18px 50px  200px 50px;
+    overflow: hidden;
+}
+@media(max-width:1450x) {
+    .DivHeaderAdmission{
+        margin-bottom: 150px;
+    }
+}
+
+@media(max-width:1350px) {
+    .DivHeaderAdmission{
+        padding: 40px 16px 0px 16px;
+        margin-bottom: 80px;
+    }
+}

@@ -1,0 +1,17 @@
+.DivBaseHeader{
+    height: 100vh;
+    padding: 18px 50px 0px 51px;
+    max-width: 1920px;
+    width: 100wh;
+    overflow: hidden;
+}
+@media(max-width:1720px){
+    .DivBaseHeader{
+        height: fit-content;
+    }
+}
+@media(max-width:700px){
+    .DivBaseHeader{
+        padding: 40px 16px 0px 16px;
+    }
+}

@@ -1,0 +1,18 @@
+.DivBaseHeaderAcademics {
+    overflow: hidden;
+    padding: 18px 50px 0px 50px;
+    margin-bottom: 200px;
+}
+
+@media(max-width:1450x) {
+    .DivBaseHeaderAcademics {
+        margin-bottom: 150px;
+    }
+}
+
+@media(max-width:1350px) {
+    .DivBaseHeaderAcademics {
+        padding: 40px 16px 0px 16px;
+        margin-bottom: 80px;
+    }
+}

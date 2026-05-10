@@ -1,0 +1,14 @@
+.DivHeaderContact{
+    padding: 18px 50px 200px 50px;
+    overflow: hidden;
+}
+@media(max-width:1915px){
+    .DivHeaderContact{
+        padding-bottom:150px ;
+    }
+}
+@media(max-width:1432px){
+    .DivHeaderContact{
+        padding: 40px 16px 80px 16px;
+    }
+}

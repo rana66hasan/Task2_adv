@@ -1,0 +1,76 @@
+.DivSection3Header {
+    margin-bottom: 200px;
+}
+
+.Div2About {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.DivBottomAbout {
+    margin: 100px 162px 0px 162px;
+}
+
+.DivBotomAbout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.textSmallAbout {
+    font-family: var(--font_secondary);
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 130%;
+    color: #1A1A1A;
+}
+
+.hiddenButton {
+    width: 58px;
+    height: 58px;
+    opacity: 1;
+    border-radius: 8px;
+    padding: 14px;
+    color: #FFFFFF;
+    border: 2px solid #333333;
+    margin-left: 20px;
+}
+
+
+@media(max-width:1600px) {
+    .DivBottomAbout {
+        margin: 80px 16px 0px 16px;
+    }
+}
+
+@media(max-width:1300px) {
+    .Div2About {
+        width: fit-content;
+        margin: auto;
+    }
+}
+
+@media(max-width:1500px) {
+    .textSmallAbout {
+        font-size: 18px;
+    }
+
+    .hiddenButton {
+        width: 48px;
+        height: 48px;
+        padding: 12px;
+        text-align: center;
+    }
+
+    .DivSection3Header {
+        margin-bottom: 154px;
+    }
+}
+
+@media(max-width:1000px) {
+    .DivSection3Header {
+        margin-bottom: 80px;
+    }
+}

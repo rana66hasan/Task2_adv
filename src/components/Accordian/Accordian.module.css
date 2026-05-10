@@ -1,0 +1,120 @@
+.DivBaseAccordian {
+    min-height: 665px;
+    opacity: 1;
+    gap: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 100px;
+    font-family: var(--font_primary);
+}
+
+.DivSubAccordian {
+    width: 771px;
+    height: 108px;
+    opacity: 1;
+    gap: 30px;
+    border-radius: 12px;
+    padding: 34px 40px;
+    background-color: #FFEFE5;
+    border: 2px solid #262626
+}
+
+.DivSubAccordianColor {
+    width: 771px;
+    height: 108;
+    opacity: 1;
+    gap: 30px;
+    border-radius: 12px;
+    padding: 34px 40px;
+    background-color: #FFFFFF;
+
+    border: 2px solid #262626;
+}
+
+.DivHeaderQuestion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.DivHeaderQuestion .p1 {
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 150%;
+    color: #262626;
+
+}
+
+.DivHeaderQuestion .p2 {
+    width: 40px;
+    height: 40px;
+    opacity: 1;
+    gap: 10px;
+    border-radius: 6px;
+    padding: 8px;
+    background-color: #FFF5F0;
+    border: 2px solid #262626;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.hiddenanswer {
+    display: none;
+}
+
+.shoeAnswer {
+    display: block;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    color: #333333;
+    border-top: 2px solid #262626;
+    margin-top: 24px;
+    padding-top: 24px;
+}
+
+@media(max-width:1775px) {
+    .DivBaseAccordian {
+        gap: 40px;
+    }
+
+    .DivHeaderQuestion .p1 {
+        font-size: 18px;
+    }
+
+    .DivSubAccordian {
+        width: 630px;
+        padding: 24px 30px;
+    }
+
+    .DivHeaderQuestion .p2 {
+        width: 32px;
+        height: 32px;
+        border-radius: 4px;
+        padding: 6px;
+    }
+}
+
+@media(max-width:1465px) {
+    .DivBaseAccordian {
+        gap: 25px;
+    }
+}
+
+@media(max-width:1445px) {
+    .DivBaseAccordian {
+        gap: 20px;
+    }
+}
+
+@media(max-width:778px) {
+    .DivSubAccordian {
+        width: 385px;
+        padding: 20px 24px;
+    }
+}

@@ -1,0 +1,156 @@
+.DivCard6Admission {
+    width: 498px;
+    height: 322px;
+    opacity: 1;
+    gap: 20px;
+    border-radius: 12px;
+    padding: 50px;
+    background-color: #FFFFFF;
+    border: 2px solid #262626;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+    display: flex;
+    flex-direction: column;
+}
+
+.DivCard6Admission h3 {
+    font-family: var(--font_secondary);
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 130%;
+    color: #1A1A1A;
+}
+
+.DivCard6Admission p {
+    font-family: var(--font_primary);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    color: #4C4C4D;
+}
+
+.numCardAdmission {
+    width: 128px;
+    height: 106px;
+    opacity: 1;
+    gap: 10px;
+    border-radius: 12px;
+    padding: 14px 30px;
+    background: #FFFFFF;
+    border: 2px solid #262626;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+    font-size: 60px;
+    color: #1A1A1A;
+    font-weight: 800;
+    line-height: 130%;
+    font-family: var(--font_secondary);
+}
+
+.DivEmptyCardAdmission {
+    width: 20px;
+    height: 20px;
+    opacity: 1;
+    background-color: #FFFFFF;
+    border: 2px solid #262626;
+    border-radius: 50%;
+    margin-left: 56px;
+    margin-top: -7px;
+}
+
+.lineAdmissionCard {
+    width: 12px;
+    height: 69px;
+    opacity: 1;
+    gap: 10px;
+    padding-right: 6px;
+    padding-left: 6px;
+    background-color: #FFBE99;
+    margin-left: 60px;
+}
+
+.lineAdmissionCard div {
+    height: 69px;
+    width: 0px;
+    opacity: 1;
+    border: 2px solid #000000;
+}
+
+@media(max-width:1745px) {
+    .DivCard6Admission {
+        width: 399px;
+        height: 255px;
+        gap: 16px;
+        border-radius: 10px;
+        padding: 40px;
+    }
+
+    .DivCard6Admission h3 {
+        font-size: 30px;
+    }
+
+    .DivCard6Admission p {
+        font-size: 16px;
+    }
+
+    .numCardAdmission {
+        width: 101px;
+        height: 77px;
+        border-radius: 10px;
+        padding: 10px 24px;
+        font-size: 44px;
+    }
+
+    .DivEmptyCardAdmission {
+        margin-left: 43px;
+        margin-top: -7px;
+    }
+
+    .lineAdmissionCard {
+        width: 12px;
+        height: 43px;
+        margin-left: 47px;
+    }
+
+    .lineAdmissionCard div {
+        height: 43px;
+    }
+}
+
+@media(max-width:900px) {
+    .DivCard6Admission {
+        width: 358px;
+        height: 204px;
+        gap: 14px;
+        padding: 30px;
+    }
+
+    .DivCard6Admission h3 {
+        font-size: 26px;
+    }
+
+    .numCardAdmission {
+        width: 101px;
+        height: 72px;
+        font-size: 40px;
+    }
+
+    .DivEmptyCardAdmission {
+        margin-left: 43px;
+        margin-top: -7px;
+    }
+
+    .lineAdmissionCard {
+        height: 63px;
+        margin-left: 47px;
+    }
+
+    .lineAdmissionCard div {
+        height: 63px;
+    }
+}
+@media(max-width:787px) {
+    
+    .DivTopCardAdmission{
+        width: fit-content;
+        margin: auto;
+    }
+}

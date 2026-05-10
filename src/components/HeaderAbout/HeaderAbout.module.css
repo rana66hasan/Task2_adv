@@ -1,0 +1,16 @@
+.DivHeaderAbout{
+    overflow: hidden;
+    padding: 18px 50px 0px 50px;
+    margin-bottom: 200px;
+}
+@media(max-width:1450px){
+    .DivHeaderAbout{
+    margin-bottom: 150px;
+}
+}
+@media(max-width:1350px){
+    .DivHeaderAbout{
+        padding: 40px 16px 0px 16px;
+        margin-bottom: 80px;
+    }
+}
